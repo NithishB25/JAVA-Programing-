@@ -19,9 +19,9 @@ public class soddwh
             else
             {
                 oddsum+=i;
-            
-            }
             i++;
+            }
+            
             System.out.print("sum of evenvalue"+evensum);
             System.out.print("sum of oddvalue"+oddsum);
             
